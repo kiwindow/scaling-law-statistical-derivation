@@ -176,7 +176,7 @@ a.set_xlabel(r"training tokens $D$")
 a.set_ylabel(r"reducible loss (nats)")
 a.text(1.2e2, rr["redundancy"] * 1.18, r"redundancy $R=\log V-H$", fontsize=8, va="bottom")
 a.text(2.5e5, 0.036, "tabular learner\n" + rf"slope ${rr['slope_tabular']:.2f}$", fontsize=8, va="bottom")
-a.text(1.6e3, 1.1e-3, "rule-informed learner\n" + rf"slope ${rr['slope_rule']:.2f}$", fontsize=8,
+a.text(1.6e3, 1.1e-3, "class-informed learner\n" + rf"slope ${rr['slope_rule']:.2f}$", fontsize=8,
        va="top", ha="left")
 a.text(1.2e2, 2.2e-5, r"dashed: $K(V-1)/(2D)$", fontsize=8, color=MUTED, va="bottom")
 fig.tight_layout()

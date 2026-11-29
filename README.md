@@ -20,7 +20,7 @@ This repository contains the Monte Carlo experiments that check these laws and t
 | File | Purpose |
 |---|---|
 | `sim_scaling.py` | Main experiment. Data scaling for `s = 1.1, 1.5, 2`, the occupancy bounds, finite context inventories, model-size scaling, the compute-optimal frontier, the profile function `G` and the sharp constant `c*`. Feeds Figures 1 to 3. |
-| `sim_rule.py` | One source, two learners. A tabular learner and a rule-informed learner see the same Zipfian data whose contexts fall into `K = 100` classes. Feeds Figure 4. |
+| `sim_rule.py` | One source, two learners. A tabular learner and a class-informed learner see the same Zipfian data whose contexts fall into `K = 100` classes. Feeds Figure 4. |
 | `make_figures.py` | Draws Figures 1 to 4 from the result files. |
 | `make_figures_ja.py` | Same figures with Japanese labels. Needs the Noto Serif CJK JP font. Edit the font path near the top of the script for your system. |
 | `results/results.json` | Output of `sim_scaling.py` used in the paper. |
@@ -63,14 +63,14 @@ Fitted slopes of the reducible loss against `D`, for `D` between `10^4` and `10^
 
 Compute-optimal frontier at `s = 1.5`: fitted slope -0.20, theory `-(s-1)/(s+1) = -0.20`.
 
-One source, two learners at `s = 1.5`, `K = 100`: the tabular learner has slope -0.33 and the rule-informed learner has slope -1.00.
+One source, two learners at `s = 1.5`, `K = 100`: the tabular learner has slope -0.33 and the class-informed learner has slope -1.00.
 
 ## 日本語による説明
 
 論文「大数の法則、中心極限定理、Zipf則から導くニューラル・スケーリング則」の数値検証に用いたコードです。
 
 - `sim_scaling.py`: 本体のシミュレーション (図1〜3)
-- `sim_rule.py`: 表型学習器と規則を知る学習器の比較 (図4)
+- `sim_rule.py`: 表型学習器と類を知る学習器の比較 (図4)
 - `make_figures.py`、`make_figures_ja.py`: 図の作成 (英語ラベル、日本語ラベル)
 - `results/`: 論文で使用した結果とログ
 

@@ -3,11 +3,11 @@
 One source, two learners (Proposition 4 of the paper).
 
 Contexts are unbounded and follow the pure Zipf law with exponent s.  The source
-obeys a finite rule: the context of rank r belongs to class (r-1) mod K, and all
+has a finite classification: the context of rank r belongs to class (r-1) mod K, and all
 contexts of a class share one next-token distribution.
 
-  * The tabular learner ignores the rule and keeps Laplace counts per context.
-  * The rule-informed learner knows the classes and pools the counts within a class.
+  * The tabular learner ignores the classes and keeps Laplace counts per context.
+  * The class-informed learner knows the classes and pools the counts within a class.
 
 Both learners see exactly the same training set.  Output: results_rule.json
 """
@@ -32,7 +32,7 @@ def kl_rows(p, cnt, n):
 def main():
     rng = np.random.default_rng(20261130)
     z = Zipf(S)
-    # the finite rule: K class distributions, fixed once
+    # the finite classification: K class distributions, fixed once
     P = rng.dirichlet(np.full(V, A_DIR), size=K)
     P = np.clip(P, 1e-12, None)
     P /= P.sum(axis=1, keepdims=True)
@@ -62,7 +62,7 @@ def main():
             seen_mass_k = np.bincount(cls, weights=pi, minlength=K)
             unseen_loss = float(np.sum((mass - seen_mass_k) * kappa_k))
             tab.append(seen_loss + unseen_loss)
-            # rule-informed learner: pool the same counts within each class
+            # class-informed learner: pool the same counts within each class
             cnt_k = np.zeros((K, V))
             np.add.at(cnt_k, cls, cnt)
             n_k = cnt_k.sum(axis=1)
@@ -73,7 +73,7 @@ def main():
             "rule": float(np.mean(rule)), "rule_se": float(np.std(rule, ddof=1) / math.sqrt(reps)),
             "clt": K * (V - 1) / (2.0 * D),
         })
-        print(f"D={D:>9}  tabular={rows[-1]['tabular']:.6f}  rule-informed={rows[-1]['rule']:.7f}  "
+        print(f"D={D:>9}  tabular={rows[-1]['tabular']:.6f}  class-informed={rows[-1]['rule']:.7f}  "
               f"K(V-1)/(2D)={rows[-1]['clt']:.7f}", flush=True)
 
     def slope(key, lo):
@@ -85,7 +85,7 @@ def main():
            "redundancy": float(np.sum(mass * kappa_k)),
            "slope_tabular": slope("tabular", 10_000), "slope_rule": slope("rule", 100_000)}
     print("redundancy R =", res["redundancy"])
-    print("slopes: tabular", res["slope_tabular"], " rule-informed", res["slope_rule"])
+    print("slopes: tabular", res["slope_tabular"], " class-informed", res["slope_rule"])
     with open(sys.argv[1] if len(sys.argv) > 1 else "results_rule.json", "w") as f:
         json.dump(res, f, indent=1)
 
