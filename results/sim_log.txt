@@ -1,0 +1,70 @@
+s=1.1 D=      100 excess=0.54778 lower=0.44842 upper=5.62748 K=82 EK=81
+s=1.1 D=      300 excess=0.50253 lower=0.40593 upper=5.11402 K=219 EK=220
+s=1.1 D=     1000 excess=0.45467 lower=0.36389 upper=4.59128 K=657 EK=657
+s=1.1 D=     3000 excess=0.41223 lower=0.32931 upper=4.15702 K=1788 EK=1782
+s=1.1 D=    10000 excess=0.36997 lower=0.29518 upper=3.72678 K=5315 EK=5325
+s=1.1 D=    30000 excess=0.33472 lower=0.26712 upper=3.37276 K=14396 EK=14455
+s=1.1 D=   100000 excess=0.30020 lower=0.23943 upper=3.02317 K=43230 EK=43189
+s=1.1 D=   300000 excess=0.27169 lower=0.21667 upper=2.73584 K=117237 EK=117251
+s=1.1 D=  1000000 excess=0.24354 lower=0.19421 upper=2.45221 K=350094 EK=350316
+s=1.1 D=  3000000 excess=0.22043 lower=0.17575 upper=2.21913 K=951070 EK=951056
+s=1.1 D= 10000000 excess=0.19758 lower=0.15753 upper=1.98906 K=2840890 EK=2841519
+   fitted slope -0.0908  theory -0.0909  c*=0.8552
+s=1.5 D=      100 excess=0.29057 lower=0.12343 upper=2.09059 K=30 EK=30
+s=1.5 D=      300 excess=0.20658 lower=0.08571 upper=1.46411 K=64 EK=63
+s=1.5 D=     1000 excess=0.14231 lower=0.05740 upper=0.98492 K=141 EK=141
+s=1.5 D=     3000 excess=0.09800 lower=0.03981 upper=0.68427 K=293 EK=293
+s=1.5 D=    10000 excess=0.06595 lower=0.02665 upper=0.45852 K=655 EK=655
+s=1.5 D=    30000 excess=0.04597 lower=0.01848 upper=0.31805 K=1370 EK=1363
+s=1.5 D=   100000 excess=0.03054 lower=0.01237 upper=0.21296 K=3057 EK=3042
+s=1.5 D=   300000 excess=0.02122 lower=0.00858 upper=0.14767 K=6307 EK=6329
+s=1.5 D=  1000000 excess=0.01425 lower=0.00574 upper=0.09886 K=14165 EK=14123
+s=1.5 D=  3000000 excess=0.00989 lower=0.00398 upper=0.06855 K=29367 EK=29377
+s=1.5 D= 10000000 excess=0.00662 lower=0.00267 upper=0.04589 K=65545 EK=65554
+   fitted slope -0.3329  theory -0.3333  c*=1.4246
+s=2.0 D=      100 excess=0.16115 lower=0.04198 upper=0.92912 K=14 EK=13
+s=2.0 D=      300 excess=0.09940 lower=0.02430 upper=0.54619 K=23 EK=23
+s=2.0 D=     1000 excess=0.05730 lower=0.01332 upper=0.30230 K=43 EK=43
+s=2.0 D=     3000 excess=0.03252 lower=0.00769 upper=0.17543 K=75 EK=75
+s=2.0 D=    10000 excess=0.01809 lower=0.00421 upper=0.09638 K=140 EK=138
+s=2.0 D=    30000 excess=0.01058 lower=0.00243 upper=0.05573 K=241 EK=239
+s=2.0 D=   100000 excess=0.00573 lower=0.00133 upper=0.03056 K=435 EK=437
+s=2.0 D=   300000 excess=0.00336 lower=0.00077 upper=0.01765 K=754 EK=756
+s=2.0 D=  1000000 excess=0.00183 lower=0.00042 upper=0.00967 K=1372 EK=1381
+s=2.0 D=  3000000 excess=0.00105 lower=0.00024 upper=0.00558 K=2381 EK=2393
+s=2.0 D= 10000000 excess=0.00058 lower=0.00013 upper=0.00306 K=4351 EK=4370
+   fitted slope -0.4982  theory -0.5000  c*=1.8394
+finite K=100 D=      100 excess=0.366360 CLT=3.500000
+finite K=100 D=      300 excess=0.257987 CLT=1.166667
+finite K=100 D=     1000 excess=0.154934 CLT=0.350000
+finite K=100 D=     3000 excess=0.078803 CLT=0.116667
+finite K=100 D=    10000 excess=0.030746 CLT=0.035000
+finite K=100 D=    30000 excess=0.011341 CLT=0.011667
+finite K=100 D=   100000 excess=0.003502 CLT=0.003500
+finite K=100 D=   300000 excess=0.001139 CLT=0.001167
+finite K=100 D=  1000000 excess=0.000343 CLT=0.000350
+finite K=100 D=  3000000 excess=0.000117 CLT=0.000117
+finite K=100 D= 10000000 excess=0.000035 CLT=0.000035
+finite K=10000 D=      100 excess=0.481847 CLT=350.000000
+finite K=10000 D=      300 excess=0.407128 CLT=116.666667
+finite K=10000 D=     1000 excess=0.330622 CLT=35.000000
+finite K=10000 D=     3000 excess=0.266775 CLT=11.666667
+finite K=10000 D=    10000 excess=0.200348 CLT=3.500000
+finite K=10000 D=    30000 excess=0.147798 CLT=1.166667
+finite K=10000 D=   100000 excess=0.096017 CLT=0.350000
+finite K=10000 D=   300000 excess=0.057039 CLT=0.116667
+finite K=10000 D=  1000000 excess=0.025959 CLT=0.035000
+finite K=10000 D=  3000000 excess=0.010553 CLT=0.011667
+finite K=10000 D= 10000000 excess=0.003413 CLT=0.003500
+capacity sweep D=100 done
+capacity sweep D=300 done
+capacity sweep D=1000 done
+capacity sweep D=3000 done
+capacity sweep D=10000 done
+capacity sweep D=30000 done
+capacity sweep D=100000 done
+capacity sweep D=300000 done
+capacity sweep D=1000000 done
+capacity sweep D=3000000 done
+capacity sweep D=10000000 done
+frontier slope -0.20105856608218162 theory -0.2

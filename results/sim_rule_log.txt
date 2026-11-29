@@ -1,0 +1,17 @@
+D=      100  tabular=0.315703  rule-informed=0.3081572  K(V-1)/(2D)=3.5000000
+D=      300  tabular=0.216061  rule-informed=0.2028456  K(V-1)/(2D)=1.1666667
+D=     1000  tabular=0.140260  rule-informed=0.1174833  K(V-1)/(2D)=0.3500000
+D=     3000  tabular=0.099259  rule-informed=0.0668689  K(V-1)/(2D)=0.1166667
+D=    10000  tabular=0.067467  rule-informed=0.0291745  K(V-1)/(2D)=0.0350000
+D=    30000  tabular=0.047131  rule-informed=0.0112497  K(V-1)/(2D)=0.0116667
+D=   100000  tabular=0.031471  rule-informed=0.0034594  K(V-1)/(2D)=0.0035000
+D=   300000  tabular=0.021860  rule-informed=0.0011842  K(V-1)/(2D)=0.0011667
+D=  1000000  tabular=0.014611  rule-informed=0.0003592  K(V-1)/(2D)=0.0003500
+D=  3000000  tabular=0.010151  rule-informed=0.0001182  K(V-1)/(2D)=0.0001167
+D= 10000000  tabular=0.006799  rule-informed=0.0000338  K(V-1)/(2D)=0.0000350
+redundancy R = 0.5674803656537163
+slopes: tabular -0.3326277933791438  rule-informed -1.004552237868952
+
+real	0m8.387s
+user	0m7.721s
+sys	0m0.461s
